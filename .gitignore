@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+.expo-shared/
+web-build/
+dist/
+ios/Pods/
+android/.gradle/
+android/app/build/
+.env
+*.log
+.DS_Store
+*.jks
+*.p8
+*.p12
+*.keystore

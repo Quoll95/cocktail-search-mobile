@@ -1,0 +1,16 @@
+{
+   "expo": {
+    "name": "Cocktail",
+    "icon": "logo.png",
+    "version": "1.0.0",
+    "slug": "marcom-cocktails",
+    "ios": {
+      "bundleIdentifier": "com.marcom.cocktails",
+      "buildNumber": "1.0.0"
+    },
+    "android": {
+      "package": "com.marcom.cocktails",
+      "versionCode": 1
+    }
+   }
+ }
